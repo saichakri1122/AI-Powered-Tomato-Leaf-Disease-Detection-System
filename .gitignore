@@ -1,7 +1,10 @@
 
 # Datasets and trained models
 /Datasets/
-/Models/
+/Models/*
+!/Models/inference/
+!/Models/inference/*.pth
+!/Models/inference/class_labels.json
 
 # Python
 __pycache__/

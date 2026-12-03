@@ -1,0 +1,30 @@
+{
+  "stage1_class_names": [
+    "Non_Tomato",
+    "Tomato"
+  ],
+  "stage2_class_names": [
+    "Bacterial_Spot",
+    "Early_Blight",
+    "Healthy",
+    "Late_Blight",
+    "Leaf_Mold",
+    "Septoria_Leaf_Spot",
+    "Spider_Mites",
+    "Target_Spot",
+    "Tomato_Mosaic_Virus",
+    "Yellow_Leaf_Curl_Virus"
+  ],
+  "stage2_class_to_idx": {
+    "Bacterial_Spot": 0,
+    "Early_Blight": 1,
+    "Healthy": 2,
+    "Late_Blight": 3,
+    "Leaf_Mold": 4,
+    "Septoria_Leaf_Spot": 5,
+    "Spider_Mites": 6,
+    "Target_Spot": 7,
+    "Tomato_Mosaic_Virus": 8,
+    "Yellow_Leaf_Curl_Virus": 9
+  }
+}
