@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { diseaseInfo } from "@/data/Diseaseinformations";
 import VoiceAssistant from "../components/voice-assistance/VoiceAssistant";
 
-const API_URL = "http://127.0.0.1:8000/predict";
+const API_URL = `${process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000"}/predict`;
 
 const HERO_IMAGE =
   "https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=1800&q=90";
